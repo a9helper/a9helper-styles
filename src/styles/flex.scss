@@ -1,0 +1,361 @@
+.flex-row {
+  flex-direction: row;
+}
+.flex-column {
+  flex-direction: column;
+}
+.flex-column-reverse {
+  flex-direction: column-reverse;
+}
+.flex-row-reverse {
+  flex-direction: row-reverse;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.flex-nowrap {
+  flex-wrap: nowrap;
+}
+.flex-wrap-reverse {
+  flex-wrap: wrap-reverse;
+}
+
+.flex-1 {
+  flex: 1;
+}
+.flex-auto {
+  flex: auto;
+}
+.flex-initial,
+.flex-0 {
+  flex: 0 1 auto;
+}
+.flex-none {
+  flex: none; //=flex: 0 0 auto;
+}
+.grow {
+  flex-grow: 1;
+}
+
+.shrink {
+  flex-shrink: 1;
+}
+// scss 生成 grow 和 .shrink和 order 从 0到 10
+@for $i from 0 through 10 {
+  .grow-#{$i} {
+    flex-grow: #{$i};
+  }
+  .shrink-#{$i} {
+    flex-shrink: #{$i};
+  }
+  .order-#{$i} {
+    order: #{$i};
+  }
+}
+.order-first {
+  order: -9999;
+}
+.order-last {
+  order: 9999;
+}
+.order-none {
+  order: 0;
+}
+.grid-cols-none {
+  grid-template-columns: none;
+}
+.grid-rows-none {
+  grid-template-rows: none;
+}
+// 使用 scss 实现grid-cols-<number> 从0 到 12
+@for $i from 0 through 12 {
+  .grid-cols-#{$i} {
+    grid-template-columns: repeat(#{$i}, minmax(0, 1fr));
+  }
+  .grid-rows-#{$i} {
+    grid-template-rows: repeat(#{$i}, minmax(0, 1fr));
+  }
+}
+.grid-flow-row {
+  grid-auto-flow: row;
+}
+.grid-flow-col {
+  grid-auto-flow: column;
+}
+.grid-flow-row-dense {
+  grid-auto-flow: row dense;
+}
+.grid-flow-col-dense {
+  grid-auto-flow: column dense;
+}
+//scss 生成 1 到 100 的 gap
+@for $i from 1 through 200 {
+  .gap-#{$i} {
+    gap: #{$i}px;
+  }
+  .gap-x-#{$i} {
+    column-gap: #{$i}px;
+  }
+  .gap-y-#{$i} {
+    row-gap: #{$i}px;
+  }
+}
+.justify-start {
+  justify-content: flex-start;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+.justify-end-safe {
+  justify-content: safe flex-end;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-center-safe {
+  justify-content: safe center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-around {
+  justify-content: space-around;
+}
+
+.justify-evenly {
+  justify-content: space-evenly;
+}
+
+.justify-stretch {
+  justify-content: stretch;
+}
+
+.justify-baseline {
+  justify-content: baseline;
+}
+
+.justify-normal {
+  justify-content: normal;
+}
+
+.justify-items-start {
+  justify-items: start;
+}
+
+.justify-items-end {
+  justify-items: end;
+}
+
+.justify-items-end-safe {
+  justify-items: safe end;
+}
+
+.justify-items-center {
+  justify-items: center;
+}
+
+.justify-items-center-safe {
+  justify-items: safe center;
+}
+
+.justify-items-stretch {
+  justify-items: stretch;
+}
+
+.justify-items-normal {
+  justify-items: normal;
+}
+.justify-self-auto {
+  justify-self: auto;
+}
+
+.justify-self-start {
+  justify-self: start;
+}
+
+.justify-self-center {
+  justify-self: center;
+}
+
+.justify-self-center-safe {
+  justify-self: safe center;
+}
+
+.justify-self-end {
+  justify-self: end;
+}
+
+.justify-self-end-safe {
+  justify-self: safe end;
+}
+
+.justify-self-stretch {
+  justify-self: stretch;
+}
+/* 图片1：align-content 相关类 */
+.content-normal {
+  align-content: normal;
+}
+.content-center {
+  align-content: center;
+}
+.content-start {
+  align-content: flex-start;
+}
+.content-end {
+  align-content: flex-end;
+}
+.content-between {
+  align-content: space-between;
+}
+.content-around {
+  align-content: space-around;
+}
+.content-evenly {
+  align-content: space-evenly;
+}
+.content-baseline {
+  align-content: baseline;
+}
+.content-stretch {
+  align-content: stretch;
+}
+
+/* 图片2：align-items 相关类 */
+.items-start {
+  align-items: flex-start;
+}
+.items-end {
+  align-items: flex-end;
+}
+.items-end-safe {
+  align-items: safe flex-end;
+}
+.items-center {
+  align-items: center;
+}
+.items-center-safe {
+  align-items: safe center;
+}
+.items-baseline {
+  align-items: baseline;
+}
+.items-baseline-last {
+  align-items: last baseline;
+}
+.items-stretch {
+  align-items: stretch;
+}
+
+/* 图片3：align-self 相关类 */
+.self-auto {
+  align-self: auto;
+}
+.self-start {
+  align-self: flex-start;
+}
+.self-end {
+  align-self: flex-end;
+}
+.self-end-safe {
+  align-self: safe flex-end;
+}
+.self-center {
+  align-self: center;
+}
+.self-center-safe {
+  align-self: safe center;
+}
+.self-stretch {
+  align-self: stretch;
+}
+.self-baseline {
+  align-self: baseline;
+}
+.self-baseline-last {
+  align-self: last baseline;
+}
+
+/* 图片4：place-content 相关类 */
+.place-content-center {
+  place-content: center;
+}
+.place-content-center-safe {
+  place-content: safe center;
+}
+.place-content-start {
+  place-content: start;
+}
+.place-content-end {
+  place-content: end;
+}
+.place-content-end-safe {
+  place-content: safe end;
+}
+.place-content-between {
+  place-content: space-between;
+}
+.place-content-around {
+  place-content: space-around;
+}
+.place-content-evenly {
+  place-content: space-evenly;
+}
+.place-content-baseline {
+  place-content: baseline;
+}
+.place-content-stretch {
+  place-content: stretch;
+}
+
+/* 图片5：place-items 相关类 */
+.place-items-start {
+  place-items: start;
+}
+.place-items-end {
+  place-items: end;
+}
+.place-items-end-safe {
+  place-items: safe end;
+}
+.place-items-center {
+  place-items: center;
+}
+.place-items-center-safe {
+  place-items: safe center;
+}
+.place-items-baseline {
+  place-items: baseline;
+}
+.place-items-stretch {
+  place-items: stretch;
+}
+
+/* 图片6：place-self 相关类 */
+.place-self-auto {
+  place-self: auto;
+}
+.place-self-start {
+  place-self: start;
+}
+.place-self-end {
+  place-self: end;
+}
+.place-self-end-safe {
+  place-self: safe end;
+}
+.place-self-center {
+  place-self: center;
+}
+.place-self-center-safe {
+  place-self: safe center;
+}
+.place-self-stretch {
+  place-self: stretch;
+}

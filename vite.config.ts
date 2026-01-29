@@ -1,7 +1,21 @@
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
+import path from 'path'
 
-// https://vite.dev/config/
 export default defineConfig({
   plugins: [vue()],
+  build: {
+    outDir: 'dist',
+    emptyOutDir: true,
+    cssCodeSplit: true, // ⭐ 每个入口单独 css
+    rollupOptions: {
+      input: {
+        common: path.resolve(__dirname, 'src/styles/common.scss'),
+      },
+      output: {
+        assetFileNames: '[name].css',
+        entryFileNames: 'ignore.js',
+      },
+    },
+  },
 })

@@ -1,0 +1,9 @@
+//scss 实现 border-radius从 0 到 100px
+@for $i from 0 through 200 {
+  .rounded-#{$i} {
+    border-radius: #{$i}px;
+  }
+}
+.rounded-none {
+  border-radius: 0;
+}

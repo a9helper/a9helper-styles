@@ -1,0 +1,78 @@
+.bg-fixed {
+  background-attachment: fixed;
+}
+.bg-local {
+  background-attachment: local;
+}
+.bg-scroll {
+  background-attachment: scroll;
+}
+.bg-clip-border {
+  background-clip: border-box;
+}
+.bg-clip-padding {
+  background-clip: padding-box;
+}
+.bg-clip-content {
+  background-clip: content-box;
+}
+.bg-clip-text {
+  background-clip: text;
+}
+.bg-origin-border {
+  background-origin: border-box;
+}
+.bg-origin-padding {
+  background-origin: padding-box;
+}
+.bg-origin-content {
+  background-origin: content-box;
+}
+.bg-top-left {
+  background-position: top left;
+}
+.bg-top {
+  background-position: top;
+}
+.bg-top-right {
+  background-position: top right;
+}
+.bg-left {
+  background-position: left;
+}
+.bg-center {
+  background-position: center;
+}
+.bg-right {
+  background-position: right;
+}
+.bg-bottom-left {
+  background-position: bottom left;
+}
+.bg-bottom {
+  background-position: bottom;
+}
+.bg-bottom-right {
+  background-position: bottom right;
+}
+.bg-repeat {
+  background-repeat: repeat;
+}
+.bg-repeat-x {
+  background-repeat: repeat-x;
+}
+.bg-repeat-y {
+  background-repeat: repeat-y;
+}
+.bg-no-repeat {
+  background-repeat: no-repeat;
+}
+.bg-auto {
+  background-size: auto;
+}
+.bg-cover {
+  background-size: cover;
+}
+.bg-contain {
+  background-size: contain;
+}

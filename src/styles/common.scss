@@ -1,0 +1,123 @@
+@use './backgrounds.scss';
+@use './borders.scss';
+@use './color.scss';
+@use './effects.scss';
+@use './flex.scss';
+@use './layout.scss';
+@use './spacing.scss';
+@use './text.scss';
+page {
+  --color-primary: #3b87f7;
+  --color-primary: var(--color-blue-700);
+  background-color: #f7f8fa;
+  background-color: #eceff4;
+  //background-color: #ccc; // 正式服注释掉
+}
+
+.color-primary {
+  color: var(--color-primary);
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.color-00 {
+  color: #000;
+}
+
+.color-1a {
+  color: #1a1a1a;
+}
+
+.color-30 {
+  color: #303030;
+}
+
+.color-60 {
+  color: #606060;
+}
+
+.color-90 {
+  color: #909090;
+}
+
+.color-c0 {
+  color: #c0c0c0;
+}
+
+.color-f0 {
+  color: #f0f0f0;
+}
+
+.color-ff {
+  color: #fff;
+}
+@font-face {
+  font-family: 'DINPro-Regular';
+  src: url('https://lvshu.seniin.com/static_files/font/din-pro/DINPro-Regular.otf');
+}
+@font-face {
+  font-family: 'DINPro-Medium';
+  src: url('https://lvshu.seniin.com/static_files/font/din-pro/DINPro-Medium.otf');
+}
+@font-face {
+  font-family: 'DINPro-Bold';
+  src: url('https://lvshu.seniin.com/static_files/font/din-pro/DINPro-Bold.otf');
+}
+.din {
+  font-family: 'DINPro-Regular', sans-serif;
+}
+.din-m {
+  font-family: 'DINPro-Medium', sans-serif;
+}
+.din-b {
+  font-family: 'DINPro-Bold', sans-serif;
+}
+
+.padding-safe-bottom {
+  padding-bottom: constant(safe-area-inset-bottom);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.padding-safe-top {
+  padding-top: constant(safe-area-inset-top);
+  padding-top: env(safe-area-inset-top);
+}
+
+image {
+  display: block;
+}
+
+.one-line {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.line-limit {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+}
+
+.line-limit-2 {
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.line-limit-1 {
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+}
+.line-limit-3 {
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+}
+
+.line-limit-4 {
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+}

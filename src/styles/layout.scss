@@ -1,0 +1,259 @@
+.box-border {
+  box-sizing: border-box;
+}
+.box-content {
+  box-sizing: content-box;
+}
+
+.hidden {
+  display: none;
+}
+
+.inline {
+  display: inline;
+}
+.block {
+  display: block;
+}
+.inline-block {
+  display: inline-block;
+}
+.flex {
+  display: flex;
+}
+.inline-flex {
+  display: inline-flex;
+}
+.grid {
+  display: grid;
+}
+.inline-grid {
+  display: inline-grid;
+}
+.contents {
+  display: contents;
+}
+.table {
+  display: table;
+}
+.inline-table {
+  display: inline-table;
+}
+
+.float-right {
+  float: right;
+}
+.float-left {
+  float: left;
+}
+.float-start {
+  float: start;
+}
+.float-end {
+  float: end;
+}
+.float-none {
+  float: none;
+}
+.clear-left {
+  clear: left;
+}
+.clear-right {
+  clear: right;
+}
+.clear-start {
+  clear: start;
+}
+.clear-end {
+  clear: end;
+}
+.clear-both {
+  clear: both;
+}
+.clear-none {
+  clear: none;
+}
+
+.object-contain {
+  object-fit: contain;
+}
+.object-cover {
+  object-fit: cover;
+}
+.object-fill {
+  object-fit: fill;
+}
+.object-none {
+  object-fit: none;
+}
+.object-scale-down {
+  object-fit: scale-down;
+}
+
+.objct-top-left {
+  object-position: top left;
+}
+.objct-top-right {
+  object-position: top right;
+}
+.objct-bottom-left {
+  object-position: bottom left;
+}
+.objct-bottom-right {
+  object-position: bottom right;
+}
+.objct-center {
+  object-position: center;
+}
+.objct-top {
+  object-position: top;
+}
+.objct-bottom {
+  object-position: bottom;
+}
+.objct-left {
+  object-position: left;
+}
+.objct-right {
+  object-position: right;
+}
+
+.overflow-auto {
+  overflow: auto;
+}
+.overflow-hidden {
+  overflow: hidden;
+}
+.overflow-visible {
+  overflow: visible;
+}
+.overflow-scroll {
+  overflow: scroll;
+}
+.overflow-clip {
+  overflow: clip;
+}
+.overflow-x-auto {
+  overflow-x: auto;
+}
+.overflow-x-hidden {
+  overflow-x: hidden;
+}
+.overflow-x-visible {
+  overflow-x: visible;
+}
+.overflow-x-scroll {
+  overflow-x: scroll;
+}
+.overflow-x-clip {
+  overflow-x: clip;
+}
+.overflow-y-auto {
+  overflow-y: auto;
+}
+.overflow-y-hidden {
+  overflow-y: hidden;
+}
+.overflow-y-visible {
+  overflow-y: visible;
+}
+.overflow-y-scroll {
+  overflow-y: scroll;
+}
+.overflow-y-clip {
+  overflow-y: clip;
+}
+
+.overscroll-auto {
+  overscroll-behavior: auto;
+}
+.overscroll-contain {
+  overscroll-behavior: contain;
+}
+.overscroll-none {
+  overscroll-behavior: none;
+}
+.overscroll-y-auto {
+  overscroll-behavior-y: auto;
+}
+
+.overscroll-y-contain {
+  overscroll-behavior-y: contain;
+}
+.overscroll-y-none {
+  overscroll-behavior-y: none;
+}
+.overscroll-x-auto {
+  overscroll-behavior-x: auto;
+}
+.overscroll-x-contain {
+  overscroll-behavior-x: contain;
+}
+.overscroll-x-none {
+  overscroll-behavior-x: none;
+}
+
+.static {
+  position: static;
+}
+.relative {
+  position: relative;
+}
+.absolute {
+  position: absolute;
+}
+.fixed {
+  position: fixed;
+}
+.sticky {
+  position: sticky;
+}
+
+.inset-0 {
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  inset: 0;
+}
+
+// scss 生成 top left right bottom 从 0px到 100px 步进 2px
+@for $i from 0 through 200 {
+  .inset-#{$i} {
+    left: #{$i}px;
+    right: #{$i}px;
+    top: #{$i}px;
+    bottom: #{$i}px;
+    inset: #{$i}px;
+  }
+  .inset-x-#{$i} {
+    left: #{$i}px;
+    right: #{$i}px;
+  }
+  .inset-y-#{$i} {
+    top: #{$i}px;
+    bottom: #{$i}px;
+  }
+  .top-#{$i} {
+    top: #{$i}px;
+  }
+  .left-#{$i} {
+    left: #{$i}px;
+  }
+  .right-#{$i} {
+    right: #{$i}px;
+  }
+  .bottom-#{$i} {
+    bottom: #{$i}px;
+  }
+}
+.visible {
+  visibility: visible;
+}
+.invisible {
+  visibility: hidden;
+}
+
+.collapse {
+  visibility: collapse;
+}
