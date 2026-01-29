@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import path from 'path'
+import { fileURLToPath } from 'url'
 
 export default defineConfig({
   plugins: [vue()],
@@ -16,6 +17,11 @@ export default defineConfig({
         assetFileNames: '[name].css',
         entryFileNames: 'ignore.js',
       },
+    },
+  },
+  resolve: {
+    alias: {
+      '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
 })
